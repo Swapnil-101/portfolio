@@ -18,6 +18,7 @@ Open http://127.0.0.1:4173. No install or build step is needed. Deploy this dire
 - Responsive layouts, keyboard navigation, reduced-motion support, native accessible dialogs, and focus restoration.
 - Company-based projects, category filters, contribution notes, and screenshot galleries.
 - Experience, skills, education, LinkedIn, email, telephone, and downloadable résumé.
+- Concise copy with top highlights for experience, end-to-end business automation, and applied AI; detailed contributions stay in project dialogs.
 
 ## Content and assets
 
